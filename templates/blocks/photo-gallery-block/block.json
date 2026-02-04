@@ -1,0 +1,13 @@
+{
+	"name": "acf/photo-gallery-block",
+	"title": "Photo Gallery Block",
+	"description": "Photo Gallery Block",
+	"category": "widgets",
+	"icon": "text-page",
+	"keywords": ["page", "photo", "gallery", "image"],
+	"acf": {
+		"mode": "editor",
+		"renderTemplate": "photo-gallery-block.php"
+	},
+	"align": "full"
+}

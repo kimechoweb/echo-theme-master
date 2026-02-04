@@ -1,0 +1,13 @@
+{
+	"name": "acf/page-title-block",
+	"title": "Page Title Banner",
+	"description": "Page Title Banner",
+	"category": "widgets",
+	"icon": "text-page",
+	"keywords": ["page", "title", "banner"],
+	"acf": {
+		"mode": "editor",
+		"renderTemplate": "page-title-block.php"
+	},
+	"align": "full"
+}

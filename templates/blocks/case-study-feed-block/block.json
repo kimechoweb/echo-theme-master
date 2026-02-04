@@ -1,0 +1,13 @@
+{
+	"name": "acf/case-study-feed-block",
+	"title": "Case Study block",
+	"description": "Case Study feed",
+	"category": "widgets",
+	"icon": "text-page",
+	"keywords": ["case", "study", "feed"],
+	"acf": {
+		"mode": "editor",
+		"renderTemplate": "templates/blocks/case-study-feed-block/case-study-feed-block.php"
+	},
+	"align": "full"
+}
